@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Total Price Calculator</title>
+</head>
+
+<body>
+
+
+    <h1 id="mgs"></h1>
+
+    <script>
+
+        const items = [
+            { name: 'laptop', price: 25, quantity: 2 },
+            { name: 'mouse', price: 10, quantity: 1 }
+        ];
+
+
+        const totalPrice = items.reduce((total, item) => total + item.price * item.quantity, 0);
+
+
+
+        console.log("Total price:", totalPrice);
+
+
+
+        document.getElementById("mgs").textContent
+    </script>
+</body>
+
+</html>

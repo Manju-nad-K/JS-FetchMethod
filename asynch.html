@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        // console.log("1");
+        // setTimeout(() => console.log("2"), 2000
+        // );
+        // console.log("3");
+
+
+
+        // console.log("start");
+        // setTimeout(() => console.log("first call back"), 3000
+        // )
+
+        // for (var i = 0; i < 5000; i++) {
+        //     console.log("i");
+
+        // }
+
+        // setTimeout(() => console.log("second call back"), 1000
+        // )
+
+        // function order(callback) {
+        //     console.log("order Placed");
+        //     callback("ready to dispatch", false);
+
+        // }
+
+        // function shipping(callback) {
+        //     console.log("shipping success");
+        //     callback("out of delivery")
+
+        // }
+
+        // order((mgs1, status) => {
+        //     if (status) {
+        //         console.log(mgs1);
+
+        //         shipping((mgs2) => {
+        //             console.log(mgs2);
+
+        //         })
+        //     } else {
+        //         console.log(mgs1);
+
+        //     }
+
+
+        // })
+
+
+
+
+        function foodorder(fooditem, callback) {
+
+            console.log(fooditem + " is ordered");
+
+            callback("shef is making your", true)
+        }
+        function foodready(callback) {
+
+            console.log("Your Food Is Ready");
+            callback("Enjoy Your Food")
+            
+        }
+
+        foodorder("noodles", (make1, status) => {
+
+            if (status) {
+                console.log(make1);
+
+                foodready((make2) => {
+                    console.log(make2);
+
+                })
+            } else {
+                console.log("not available that food item");
+
+            }
+
+
+
+
+        })
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,32 @@
+<p style="color: rgb(196, 173, 255); ">Enter Your Otp &nbsp;
+</p><br>
+<input type=" text" name="" id="inputOtp">
+<button onclick="validateOtp()">Validate OTP</button>
+
+
+
+
+
+<h1 id="mgs">--</h1>
+
+
+<script>
+
+    function validateOtp() {
+        var inputOtp = document.getElementById("inputOtp").value;
+        var otp = localStorage.getItem("otp")
+
+        if (inputOtp === otp) {
+
+            document.getElementById("mgs").textContent = "OTP verification is SuccessFully Done ";
+            document.getElementById("mgs").style.color = "green";
+        } else {
+            document.getElementById("mgs").textContent = "Invalid OTP";
+            document.getElementById("mgs").style.color = "red";
+
+        }
+
+    }
+
+
+</script>

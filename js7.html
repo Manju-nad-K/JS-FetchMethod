@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        // function greet(callback) {
+
+        //     console.log("Hi!......");
+
+        //     callback(name())
+
+        // }
+
+        // function name() {
+        //     console.log("Manoj");
+
+
+        // }
+
+        // greet(name);
+
+
+        //    1q
+        function greet(name) {
+
+            console.log("hello " + name)
+        }
+
+        greet("prabas");
+
+
+        //    2q
+
+        function sum(a, b) {
+
+            console.log(a + b)
+        }
+
+        sum(2, 3)
+
+
+        //    3q
+
+        function square(a) {
+            console.log(a * a);
+
+        }
+
+        square(4)
+
+
+        // 4q
+
+        function avr(arr) {
+            var sum = 0;
+            for (var i = 0; i < arr.length; i++) {
+
+                sum = sum + arr[i];
+            }
+
+            console.log(sum / arr.length);
+
+        }
+
+        var arr = [1, 2, 3];
+
+        avr(arr);
+
+
+        // 5q
+
+        function vow(str) {
+
+            for (var i = 0; i < str.length; i++) {
+                let ch = str[i].toLowerCase();
+                if (ch === 'a' || ch === 'e' || ch === 'i' || ch === 'o') {
+                    console.log("vow found " + ch)
+                    return true;
+                }
+
+            }
+
+            console.log("vow not found")
+            return false;
+        }
+
+        var str = "fjti"
+
+        vow(str);
+
+
+
+
+    </script>
+
+</body>
+
+</html>

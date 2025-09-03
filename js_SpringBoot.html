@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Employee List (Using Fetch)</title>
+    <style>
+        table {
+            width: 60%;
+            border-collapse: collapse;
+            margin: 20px auto;
+            font-family: Arial, sans-serif;
+        }
+
+        th,
+        td {
+            border: 1px solid #999;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        h1 {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Employee Table</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Role</th>
+                <th>Salary (₹)</th>
+            </tr>
+        </thead>
+        <tbody id="empTableBody">
+
+        </tbody>
+    </table>
+
+    <script>
+        fetch("http://localhost:8089/api/employees")
+            .then(response => response.json())
+            .then(data => {
+                const tbody = document.getElementById("empTableBody");
+                data.forEach(emp => {
+                    const row = document.createElement("tr");
+
+                    const nameCell = document.createElement("td");
+                    nameCell.textContent = emp.name;
+
+                    const roleCell = document.createElement("td");
+                    roleCell.textContent = emp.role;
+
+                    const salaryCell = document.createElement("td");
+                    salaryCell.textContent = emp.salary;
+
+                    row.appendChild(nameCell);
+                    row.appendChild(roleCell);
+                    row.appendChild(salaryCell);
+
+                    tbody.appendChild(row);
+                });
+            })
+            .catch(error => {
+                console.error("Error fetching employees:", error);
+            });
+    </script>
+</body>
+
+</html>

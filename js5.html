@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // Q 1 Print Multiples of 5 up to 50
+        for (var i = 1; i <= 50; i++) {
+
+            if (i % 5 == 0) {
+                console.log(i)
+            }
+        }
+
+
+        // Q  2 Sum of Numbers from 1 to 100
+
+        var sum = 0;
+
+        for (var i = 1; i <= 100; i++) {
+            sum = sum + i;
+        }
+
+        console.log("sum =" + sum)
+
+
+        //  Q  3 Create a JavaScript program that calculates the factorial of a given number using a for loop.
+
+
+
+        var num = 5;
+        var fact = 1;
+        for (var i = 1; i <= num; i++) {
+            fact = fact * i;
+        }
+
+        console.log("fact of 5" + fact)
+
+
+        //    Q 4 Print Numbers in Reverse Order[10-1]
+
+        for (var i = 10; i >= 1; i--) {
+            console.log(i)
+        }
+
+        //      Q5 Print the Alphabet
+
+        for (var i = 65; i <= 90; i++) {
+            console.log(String.fromCharCode(i))
+        }
+
+
+        for (var i = 97; i <= 122; i++) {
+            console.log(String.fromCharCode(i))
+        }
+
+    </script>
+</body>
+
+</html>

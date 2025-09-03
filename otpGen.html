@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <h1 style="color: cadetblue;">Varify Our Otp</h1>
+
+    <button onclick="genOtp()"
+        style="border-color: white;background-color: aqua;border-radius: 10px;width: 150px;height: 40px;">Generate
+        OTP</button>
+    <span style="color: red;font-size: xx-small;">Dont share This OTp to Anyone </span>
+    <p style="color: cadetblue;font-style: italic;">Our OTP : <span id="disOtp"
+            style="color: black;font-size: xx-large;">-----</span></p>
+
+
+
+
+
+
+
+
+
+    <!-- <p style="color: rgb(196, 173, 255); ">Enter Your Otp &nbsp;
+    </p><br>
+    <input type=" text" name="" id="inputOtp">
+    <button onclick="validateOtp()">Validate OTP</button>
+
+
+    <h1 id="mgs">--</h1> -->
+
+    <a href="enterOtp.html" style="text-decoration:none;color: orange;">Verify Here</a>
+
+
+    <script>
+        var generatOpt = "";
+        function genOtp() {
+
+            generatOpt = Math.floor(1000 + Math.random() * 1000);
+            document.getElementById("disOtp").textContent = generatOpt;
+
+            console.log(generatOpt);
+
+        }
+
+        genOtp()
+
+        localStorage.setItem("otp", generatOpt)
+
+        // function validateOtp() {
+        //     var inputOtp = document.getElementById("inputOtp").value;
+
+        //     if (inputOtp === generatOpt.toString()) {
+
+        //         document.getElementById("mgs").textContent = "OTP verification is SuccessFully Done ";
+        //         document.getElementById("mgs").style.color = "green";
+        //     } else {
+        //         document.getElementById("mgs").textContent = "Invalid OTP";
+        //         document.getElementById("mgs").style.color = "red";
+
+        //     }
+
+        // }
+
+
+
+    </script>
+</body>
+
+</html>

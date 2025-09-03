@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- <h1>Welcome to Your Website <input type="button" onclick="update()" value="view our Site">
+        <p id="count">Views :0</p>
+    </h1> -->
+    <h1 style="color: blue;" id="arr"></h1>
+    <h1 style="color: brown;" id="mgs">---</h1>
+
+
+    <script>
+
+
+
+
+        // function updateSec() {
+        //     var count = 0;
+
+        //     function inner() {
+
+        //         count++
+
+        //         var p = document.getElementById("count")
+        //         p.innerText = `Views :${count}`;
+        //     }
+        //     return inner
+
+        // }
+
+        // var update = updateSec();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        //closure is a function that can access thire variables in this outerscore even after exicuting the function
+
+        //       it gives security for ur variables in our function
+
+        // imagine in our house u have laptop and u are going out side and u gave room key to ur frd so ur frd can acces ur laptop to using that key
+
+
+
+
+
+
+        // function house() {
+        //     var prop = "laptop";
+
+        //     function key() {
+        //         console.log(prop);
+
+        //     }
+
+        //     return key
+        // }
+
+        // var frd = house()
+
+        // frd()
+
+
+
+
+
+        // var prop = "laptop";
+
+        // console.log(prop);
+
+        // console.log(prop);
+        // console.log(prop);
+
+
+
+
+        // let myset = new Set();
+
+        // myset.add(12);
+        // myset.add("manoj");
+        // myset.add(12);
+        // myset.add(null);
+
+        // myset.delete(12);
+        // console.log(myset.has("manoj"));
+        // console.log(myset.size)
+
+        // let userIds = ["123r", "123r", "121w"];
+        // let users = ["ram", "ram"];
+        // let set = new Set(userIds);
+
+
+        // for (let a of userIds) {
+
+        //     for (let b of users) {
+        //         users = users + userIds;
+        //     }
+        // }
+
+        // console.log(users)
+
+        // for (let value of set) {
+        //     console.log(value)
+        // }
+
+
+
+        // let price = [200, 100, 100];
+
+        // let total = price.reduce(function (total, price) {
+        //     return total + price;
+        // });
+
+        // console.log(total)
+
+
+        // var a = 10;
+        // var a = 20
+
+        // let b = 20
+        // b = 46
+
+        // const m = 16
+        // m = 14
+
+        // console.log(m);
+
+
+        // function outer() {
+
+        //     var n = 10;
+
+        //     function inner() {
+
+        //         console.log(n);
+        //     }
+
+        //     return inner;
+        // }
+
+        // var res = outer();
+
+        // res()
+
+        // var a = 12;
+        // function aa() {
+
+
+        //     console.log(this.a);
+        // }
+
+        // aa()
+
+        // iife  imediatly invokble function expression
+
+
+
+        // (function (name) {
+        //     console.log("hello " + name)
+        // })("manoj");
+
+
+
+        // console.log((function (a) {
+        //     return a;
+        // })(12));
+
+
+
+        // let add = (a, b) => console.log(a + b);
+        // // add(12, 12)
+
+        // var arr = [2, 3, 4, 5];
+
+        // var double = arr.map(n => n + n);
+        // // console.log(double);
+
+
+        // for (var i = 0; i < double.length; i++) {
+
+        //     console.log(double[i])
+        // }
+
+        // var d = 1;
+
+        // console.log(typeof double);
+
+        // console.log(typeof d);
+
+
+
+
+
+        //  promises
+        //  promise is a object its return soem data eigther promise is resolved or reject
+
+        //  that is about tea shop we take 3 situations if cus order chai if its take more time to this prepare we disply one mgs if it ready to instantly we have to disply anothder mgs
+
+
+
+
+        // function order(name) {
+
+        //     return new Promise((resolve, reject) => {
+
+        //         console.log(`${name} orderd chai.....`);
+
+        //         setTimeout(() => {
+        //             let chance = Math.random();
+        //             if (chance < .2) {
+        //                 reject(name + " Your Tea is Getting late")
+        //             } else {
+        //                 resolve(name + " Your Tea Is Ready")
+        //             }
+        //         }, 2000)
+
+        //     }
+
+        //     )
+
+
+
+
+        //         ;
+        // }
+
+
+        // order("manoj")
+        //     .then(res => {
+        //         console.log(res)
+        //     })
+        //     .catch(rej => {
+        //         console.log(rej);
+
+        //     })
+
+
+
+
+
+        // fetch("https://jsonplaceholder.typicode.com/posts")
+        //     .then(response => response.json())
+        //     .then(data => { console.log(data); }
+        //     )
+        //     .catch(err => console.log("error" + err)
+        //     )
+
+
+
+
+
+        // var arr = [1, 2, 3, 4, 5];
+        // console.log(...arr);
+
+        // var arr1 = [-3, -2, -1, 0]
+
+        // var arr3 = [...arr]
+        // console.log(...arr3);
+
+
+
+        // var add = (a, b, c, d) => {
+        //     return a + b + c + d;
+        // };
+
+        // var arr = [5, 5, 5, 5]
+        // console.log(add(...arr));
+
+
+
+        // function add(...nums) {
+        //     return nums.reduce(sum => sum + sum, 0);
+        // }
+
+
+        // console.log(add(1, 2, 3, 4, 5));
+
+        // const [first, ...rest] = [1, 2, 3, 4];
+
+        // console.log(rest);
+        // console.log(rest);
+
+
+
+
+        // shallow copy deep copy
+
+        //  shallow  not completly
+        // deep completly
+
+
+        // let emp = { name: "manoj", role: "java", sal: 50000, place: { status: "" } }
+
+        // let emp1 = { name: "mahesh", role: "js", sal: 40000 }
+        // let emp2 = { name: "pawan", role: "react", sal: 30000 }
+
+
+        // let copyemp = { ...emp }
+
+        // let copyemp = JSON.parse(JSON.stringify(emp))
+
+        // copyemp.role = "react"
+        // copyemp.place.status = "l1"
+
+        // console.log(emp);
+        // console.log(copyemp);
+        // console.log(emp);
+
+
+
+        // Object.keys(emp).forEach(key => {
+
+
+
+        //     console.log(key + "-" + emp[key]);
+
+        // });
+
+
+        // let std1 = { name: "harshitha", class: "10th", status: { place: "" } }
+        // let std2 = { name: "ramesh", class: "10th", status: { place: "" } }
+        // let std3 = { name: "arjun", class: "10th", status: { place: "" } }
+        // let std4 = { name: "swetha", class: "10th", status: { place: "" } }
+        // let std5 = { name: "rishitha", class: "10th", status: { place: "" } }
+
+
+        // //       1.s.c  2 d.c
+
+        // let copystd1 = JSON.parse(JSON.stringify(std1));
+        // let copystd2 = JSON.parse(JSON.stringify(std2));
+        // let copystd3 = JSON.parse(JSON.stringify(std3));
+        // let copystd4 = JSON.parse(JSON.stringify(std4));
+        // let copystd5 = JSON.parse(JSON.stringify(std5));
+
+        // copystd1.status.place = "section A"
+        // copystd2.status.place = "section B"
+        // copystd3.status.place = "section C"
+        // copystd4.status.place = "section B"
+        // copystd5.status.place = "section A"
+
+
+
+
+        // if (copystd1.status.place === "section A") {
+
+        //     console.log(copystd1);
+
+        // }
+
+        // if (copystd2.status.place === "section A") {
+
+        //     console.log(copystd2);
+
+        // }
+
+        // if (copystd3.status.place === "section A") {
+
+        //     console.log(copystd3);
+
+        // }
+
+        // if (copystd4.status.place === "section A") {
+
+        //     console.log(copystd4);
+
+        // }
+
+        // if (copystd5.status.place === "section A") {
+
+        //     console.log(copystd5);
+
+        // }
+
+
+
+
+        // function A(callBack1, callBack2) {
+        //     callBack1();
+        //     callBack2();
+        // }
+
+        // A(() => { console.log("func-b") },
+        //     () => { console.log("func-c") })
+
+
+
+
+        // function A(x, y, z) {
+
+        //     x();
+        //     y();
+        //     z();
+        // }
+
+
+
+
+        // A(() => { console.log("X-fun"); }, () => { console.log("Y-fun"); }, () => { console.log("Z-fun"); });
+
+
+        // function print(multi, sum) {
+        //     console.log(multi(2))
+        //     console.log(sum(10));
+
+
+        // function addmulti(x) {
+        //     return x * 10;
+        // }
+
+        // function addsum(x) {
+        //     return x + 10;
+        // }
+
+        // print((x) => x * 10, (z) => z + 10);
+
+
+
+        // let emp = {
+        //     name: "kalyan",
+        //     role: "java",
+        //     address: {
+        //         city: "hyd",
+        //         pincode: 50900
+        //     }
+        // }
+
+
+        // let emp1 = {
+        //     name: "kalyan",
+        //     role: "java",
+
+        // }
+
+        // console.log(emp.address?.pincode);// 50900
+
+
+        // console.log(emp1.address?.pincode); // undifined
+
+
+
+        // console.log("they are selected for this project");
+
+
+        // let user = {
+
+
+
+        //     greet() {
+
+        //         return "hello"
+        //     }
+        // };
+
+        // console.log(user.greet());
+        // console.log(user.sayHello?.());
+
+
+        // var n = -1;
+
+        // if (Math.sign(n) == 1) {
+        //     console.log("its positive Num");
+
+        // } else if (Math.sign(n) == 0) {
+        //     console.log("the num is ");
+        // } else {
+        //     console.log("the num is nagitive num");
+
+        // }
+
+
+
+
+        // console.log(Math.abs(-23));
+
+
+        // var prs1Scr = 86;
+        // var prs2Scr = 76
+
+        // var diff = prs2Scr - prs1Scr;
+        // console.log(diff);
+        // var dif = Math.abs(prs2Scr - prs1Scr);
+        // console.log(dif);
+
+        // console.log(Math.round(4.7));
+
+
+        // let avgRating = 4.2;
+        // console.log("Stars: " + "★".repeat(Math.round(avgRating)));  // ★★★★★
+
+        // var tPrice = 400;
+        // var tax = 33.6;
+
+        // var total = Math.round(tPrice + tax);
+        // console.log(tPrice + tax);
+
+        // console.log(total)
+
+        // console.log(Math.floor(8));
+        // console.log(Math.trunc(5.43))
+
+
+
+
+        // function generatOtp() {
+
+        //     return Math.floor(1000 + Math.random() * 1000);
+        // }
+
+
+
+        // map,filter,reduce,find,some,every
+        // map using existing array and it return new array not change existing
+        // if congition is frue its retun that value
+        // give one sigle value add all elements in array
+        // if we give on condition on array that fist maching is return
+        // if present any value to match that condition 
+        // if present all values to match that given condition
+
+        // var arr = [1, 2, 3, 4, 5];
+
+
+
+        // var res = arr.reduce((a, b) => a + b, 0);
+
+        // console.log(res);
+
+
+        // document.getElementById("arr").innerText = "Array= [" + arr + "]"
+        // document.getElementById("mgs").innerText = "Modifieng Array= [" + res + "]"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        // function order(name) {
+
+        //     return new Promise((resolve, reject) => {
+
+        //         console.log(`${name} orderd chai.....`);
+
+        //         setTimeout(() => {
+        //             let chance = Math.random();
+        //             if (chance < .2) {
+        //                 reject(name + " Your Tea is Getting late")
+        //             } else {
+        //                 resolve(name + " Your Tea Is Ready")
+        //             }
+        //         }, 2000)
+
+        //     }
+
+        //     )
+
+        //         ;
+        // }
+
+
+        // order("manoj")
+        //     .then(res => {
+        //         console.log(res)
+        //     })
+        //     .catch(rej => {
+        //         console.log(rej);
+
+        //     })
+
+
+
+
+
+        // function order(orderId) {
+
+        //     return new Promise((resolve, reject) => {
+
+        //         resolve("Ordered with id " + orderId)
+        //     })
+        // }
+
+        // function delivery(orderId) {
+
+        //     return new Promise((resolve, reject) => {
+
+        //         resolve("delivered with id " + orderId)
+        //     })
+        // }
+
+
+        // order(1233).then((res) => console.log(res)
+        // )
+
+        var sprice = 400;
+        var pprice = 200;
+        var sprice = 100;
+        var suprice = 500;
+        var tprice = 100;
+        var arr = [
+            { prod: "shirt", price: sprice },
+            { prod: "pant", price: pprice },
+            { prod: "suit", price: sprice },
+            { prod: "tshirt", price: tprice },
+        ]
+
+        for (var i = 0; i < arr.length; i++) {
+
+            console.log(arr[i]);
+
+        }
+
+
+        var res = arr.map(e => e.price + (e.price / 10));
+
+
+        for (var i = 0; i < arr.length; i++) {
+
+            console.log(res[i]);
+
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

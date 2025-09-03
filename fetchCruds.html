@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <Script>
+
+
+        fetch("http://localhost:3000/products")
+            .then(res => res.json())
+            .then(products => {
+
+                products.forEach(product => {
+                    fetch(`http://localhost:3000/products/${product.id}`, {
+                        method: "DELETE"
+                    })
+                        .then(res => {
+                            if (res.ok) {
+                                console.log(`Product ${product.id} deleted`);
+                            } else {
+                                console.log(`Failed to delete product ${product.id}`);
+                            }
+                        })
+                        .catch(err => console.log("Error: " + err));
+                });
+            })
+            .catch(err => console.log("Error fetching products: " + err));
+
+
+
+
+
+
+        const options = {
+            method: "GET",
+        };
+
+        fetch("http://localhost:3000/products", options)
+            .then(response => response.json())
+            .then(res => {
+                console.log(res);
+            })
+            .catch(er => {
+                console.error("Error:", er);
+            });
+
+
+
+
+
+
+
+
+
+
+
+
+        let options = {
+            method: "PUT",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                id: "3",
+                name: "keyboard"
+            })
+        };
+
+        fetch("http://localhost:3000/products/3", options)
+            .then(res => {
+                if (res.ok) {
+                    console.log("added successfully");
+                } else {
+                    console.log("invalid details");
+                }
+            })
+            .catch(err => {
+                console.log("error: " + err);
+            });
+
+
+
+
+        let options = {
+            method: "PATCH",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                name: "monitor"
+            })
+        };
+
+        fetch("http://localhost:3000/products/1", options)
+            .then(res => {
+                if (res.ok) {
+                    console.log("updated successfully with PATCH");
+                } else {
+                    console.log("update failed");
+                }
+            })
+            .catch(err => {
+                console.log("error: " + err);
+            });
+
+
+
+        let options = {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                id: "5",
+                name: "pc"
+            })
+        };
+
+        fetch("http://localhost:3000/products", options)
+            .then(res => {
+                if (res.ok) {
+                    console.log("new product added successfully");
+                } else {
+                    console.log("failed to add product");
+                }
+            })
+            .catch(err => {
+                console.log("error: " + err);
+            });
+
+
+
+        fetch("http://localhost:3000/products")
+            .then(res => res.json())
+            .then(response => {
+                response.forEach(product => {
+                    let options = {
+                        method: "DELETE"
+                    };
+
+                    fetch(`http://localhost:3000/products/${product.id}`, options)
+                        .then(res => {
+                            if (res.ok) {
+                                console.log("Product deleted");
+                            } else {
+                                console.log("Invalid");
+                            }
+                        })
+                        .catch(err => {
+                            console.log("Erroor: " + err);
+                        });
+                });
+            })
+            .catch(err => {
+                console.log("Errro: " + err);
+            });
+
+
+
+
+
+    </Script>
+</body>
+
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+
+
+    <form id="form">
+
+
+        <label for="name">Name</label>
+        <input type="text" id="name">
+        <p style="color: red;" id="error"></p>
+
+        <label for="number">Number</label>
+        <input type="number" id="number">
+        <p style="color: red;" id="Nerror"></p>
+
+        <label for="email">Email</label>
+        <input type="text" id="email">
+        <p style="color: red;" id="Eerror"></p>
+        <label for="pass">Password</label>
+        <input type="password" id="pass">
+        <p style="color: red;" id="Eerror"></p> <br><br>
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <script>
+
+        document.getElementById("form").addEventListener("submit", function (e) {
+
+            e.preventDefault();
+
+
+            var name = document.getElementById("name").value.trim()
+            var number = document.getElementById("number").value.trim()
+            var email = document.getElementById("email").value.trim()
+            var pass = document.getElementById("pass").value.trim()
+
+
+
+            if (name === "") {
+                document.getElementById("error").innerText = "Name Must Enter"
+            }
+            if (number < 10) {
+                document.getElementById("Nerror").innerText = " must be 10 numbers "
+            }
+            if (!email.includes("@") || !email.includes(".")) {
+                document.getElementById("Eerror").innerText = " Enter Valid Email "
+            }
+            if (!pass.includes("@") || !pass.includes("&")) {
+
+                document.getElementById("pass").innerText = " Add symbols like @,& "
+            }
+
+
+        })
+
+
+
+
+
+
+
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- // Event Handling :Event hadling in javascript is a process of responding to user actions like clicking a button and
+    pressing a key by using some functions
+    // .js provides how to react or responce of somtihng happens in the browser
+
+
+    /**
+    *
+    * clousers
+    * we can do in 3 ways
+    *
+    * 1 .Inline event handling
+    * 2.propertie event handling
+    * 3.Event Listeners
+    */ -->
+
+
+
+    </script>
+</body>
+
+</html>
